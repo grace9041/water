@@ -1,0 +1,64 @@
+{
+  "name": "aquapure-website",
+  "version": "1.0.0",
+  "description": "Premium natural water brand website with responsive design and interactive features",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -c-1",
+    "dev": "npx live-server --port=8000 --host=localhost",
+    "build": "echo 'No build process needed for vanilla HTML/CSS/JS'",
+    "validate-html": "npx html-validate index.html",
+    "lint-css": "npx stylelint css/*.css",
+    "lint-js": "npx eslint js/*.js",
+    "optimize-images": "npx imagemin assets/images/* --out-dir=assets/images/optimized",
+    "lighthouse": "npx lighthouse http://localhost:8000 --output=html --output-path=./lighthouse-report.html",
+    "test": "echo 'No test framework configured yet'"
+  },
+  "keywords": [
+    "water",
+    "premium",
+    "brand",
+    "website",
+    "responsive",
+    "html5",
+    "css3",
+    "javascript",
+    "mobile-first",
+    "seo"
+  ],
+  "author": {
+    "name": "양경원",
+    "phone": "010-5351-7822",
+    "email": "contact@aquapure.kr"
+  },
+  "license": "MIT",
+  "homepage": "https://aquapure.kr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aquapure/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aquapure/website/issues"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "html-validate": "^7.0.0",
+    "http-server": "^14.0.0",
+    "imagemin": "^8.0.0",
+    "imagemin-cli": "^7.0.0",
+    "lighthouse": "^10.0.0",
+    "live-server": "^1.2.2",
+    "stylelint": "^15.0.0",
+    "stylelint-config-standard": "^33.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
